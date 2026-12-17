@@ -15,6 +15,8 @@
   <img alt="Apple Silicon and Intel" src="https://img.shields.io/badge/Apple%20Silicon%20%26%20Intel-native-1f1e1d">
 </p>
 
+<p align="center"><a href="INSTALL.md"><b>How to install →</b></a></p>
+
 ---
 
 Have you ever been deep in a long conversation with Claude or ChatGPT, hit one line you didn't quite understand, and had to choose between derailing the whole chat with a side question or opening a new chat that knows nothing about what you were discussing?
@@ -78,13 +80,15 @@ Every feature can be switched off, and every shortcut can be changed, in **Setti
 
 ## Install
 
-In Terminal. This way gives no security warning:
+**Step-by-step guide, with fixes for the "could not verify" warning: [How to install Side Chat](INSTALL.md).**
+
+The short version, in Terminal. This way gives no security warning:
 
 ```bash
 curl -fsSL https://github.com/roderichlee/side-chat-updates/releases/latest/download/install.sh | bash
 ```
 
-Or download the **.dmg** from the [latest release](https://github.com/roderichlee/side-chat-updates/releases/latest) and drag Side Chat into Applications. Since the app isn't notarized by Apple yet, allow it once in **System Settings → Privacy & Security → Open Anyway**.
+Or download the **.dmg** from the [latest release](https://github.com/roderichlee/side-chat-updates/releases/latest) and drag Side Chat into Applications. Since the app isn't notarized by Apple yet, allow it once in **System Settings → Privacy & Security → Open Anyway** ([how](INSTALL.md#option-2-download-the-disk-image)).
 
 On first launch, a short guide walks you through:
 - the two macOS permissions,
