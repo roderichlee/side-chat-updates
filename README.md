@@ -81,13 +81,14 @@ Every feature can be switched off, and every shortcut can be changed, in **Setti
 ### The app
 
 - **Works with your account.** Sign in with ChatGPT to use your Plus or Pro plan with no API key, sign in with OpenRouter, or use an Anthropic, OpenAI or Google Gemini key.
+- **No API key? Use Gemini for free.** The setup guide's **No API key?** button walks you through getting a free Google Gemini key in about a minute. The free tier has daily limits, and Google may use what you send on it to improve its products.
 - **Free and offline with Apple's model** *(new)*. On macOS 26 or later with Apple Intelligence on, use Apple's on-device model: no account, no cost, and nothing leaves your Mac. It's a smaller model, so it's best for quick explanations.
 - **Cheaper follow-ups.** With Claude, the chat and screenshot are cached after your first question, so follow-up questions cost less.
 - **Looks at home on a Mac.** A clean, quiet layout with a see-through glass background like the Claude app's sidebar, Apple's own SF Pro font (or New York, Apple's serif, for answers), light or dark mode, and your choice of text size and menu bar icon.
 - **Liquid Glass** *(new)*. On macOS 26 or later, choose **Settings → Appearance → Window glass → Liquid Glass** and the pop-up bends and lights what's behind it at its edges, like real glass.
 - **Fades when you click away.** Click another app and the pop-up turns see-through, so you can read what's behind it. Click it to bring it back.
-- **Opens where you left it.** Move or resize the pop-up and it reopens there.
-- **Always on top.** The pop-up opens above every window, even full-screen apps, and Settings opens above the pop-up.
+- **Opens where you left it.** Move or resize the pop-up and it reopens there. With more than one screen, it opens at the same spot on the screen you're using.
+- **Always on top, on every desktop.** The pop-up opens above every window, even full-screen apps, on whichever desktop (Space) you're on. Settings opens above the pop-up and comes to your desktop instead of switching you away.
 - **Stays out of the way.** It lives in the menu bar. <kbd>Esc</kbd> hides it and sends you back to the app you were in.
 - **Updates itself.** Every update is signed and checked before it installs.
 

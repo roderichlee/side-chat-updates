@@ -77,6 +77,8 @@ A short welcome guide walks you through three things.
 
    Each one opens System Settings. Switch **Side Chat** on there, then come back. If macOS asks you to quit and reopen Side Chat, do that.
 2. **Connecting an AI.** Sign in with ChatGPT (uses your Plus or Pro plan), sign in with OpenRouter, or paste an Anthropic, OpenAI or Google Gemini API key. Keys stay in your Mac's Keychain.
+
+   **No API key?** Click that button in the guide. It walks you through getting a free Google Gemini key: open Google AI Studio, click **Create API key**, copy it and paste it into Side Chat. On macOS 26 or later with Apple Intelligence, you can also pick Apple's free on-device model.
 3. **Choosing your hotkey.** The default is <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>Space</kbd>.
 
 Then try it: highlight a sentence anywhere, press your hotkey, and ask a question. Side Chat lives in the menu bar at the top of the screen (a chat-bubbles icon), not in the Dock.
@@ -91,6 +93,7 @@ Then try it: highlight a sentence anywhere, press your hotkey, and ask a questio
 | **"Side Chat is damaged and can't be opened"** | Run the `xattr` line from [If neither works](#if-neither-works), then open it again. |
 | **Nothing happens when I press the hotkey** | Check **System Settings → Privacy & Security → Accessibility**: Side Chat must be on. If it's already on, switch it off and on again, then quit and reopen Side Chat. Another app may also use the same hotkey; pick a different one in Side Chat's Settings. |
 | **The pop-up opens but has no screenshot** | Turn on Side Chat in **System Settings → Privacy & Security → Screen & System Audio Recording**, then quit and reopen it. |
+| **The pop-up opens on a different desktop** | Update to 0.6.1 or later (**Check for Updates…** in the menu bar menu). It now opens on whichever desktop you're on. |
 | **I can't find the app after installing** | Look for its chat-bubbles icon in the menu bar at the top of the screen. It doesn't stay in the Dock. |
 | **"zsh: command not found: curl"** | Very unusual on a Mac. Use Option 2 instead. |
 
